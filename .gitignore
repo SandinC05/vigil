@@ -1,0 +1,8 @@
+.DS_Store
+_scratch/
+node_modules/
+.playwright-mcp/
+build/
+DerivedData/
+*.xcuserstate
+.swiftpm/

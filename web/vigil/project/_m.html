@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=390"><style>
+html,body{margin:0;padding:0;background:#111;width:390px}
+iframe{width:390px;height:100vh;border:0;display:block}
+</style></head>
+<body><iframe src="Vigil.html" id="f"></iframe>
+<script>
+// resize iframe to content
+const f=document.getElementById('f');
+f.onload=()=>{
+  try{f.style.height=f.contentDocument.body.scrollHeight+'px'}catch(e){}
+};
+</script>
+</body></html>
